@@ -8,6 +8,7 @@ Java 1.8, Python 2.7, Nodejs 6.10, Maven 3.5 and Thrift 0.10.0
 2. Python 
 3. Java
 ### Architecture
+- [[/images/architecture-assignment1.png|Architecture]]
 - [Diagram](https://docs.google.com/drawings/d/19chcWVkfiW3oI-hUS-BHrzJiR2wj6C1GwNs-TODe4aw)
 - Used Json String for communication between the micro-services
 
