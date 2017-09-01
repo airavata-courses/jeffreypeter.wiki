@@ -1,4 +1,3 @@
-# Assignment 1
 ## Operating System: 
 - Developed in windows 10
 - Tested in both Windows 10 & Ubuntu 16
