@@ -4,13 +4,14 @@
 ## Technologies: 
 Java 1.8, Python 2.7, Nodejs 6.10, Maven 3.5 and Thrift 0.10.0
 ### Installation for Linux
+```
 sudo apt-get install default-jre
 sudo apt-get install default-jdk
 sudo apt-get install python
 sudo python setup.py install
 sudo apt-get install nodejs
 sudo apt-get install npm
-
+```
 # Components: 
 1. Java 
 2. Python 
