@@ -3,6 +3,14 @@
 - Tested in both Windows 10 & Ubuntu 16
 ## Technologies: 
 Java 1.8, Python 2.7, Nodejs 6.10, Maven 3.5 and Thrift 0.10.0
+### Installation for Linux
+sudo apt-get install default-jre
+sudo apt-get install default-jdk
+sudo apt-get install python
+sudo python setup.py install
+sudo apt-get install nodejs
+sudo apt-get install npm
+
 # Components: 
 1. Java 
 2. Python 
@@ -78,6 +86,7 @@ npm install body-parser
 2. Start nodejs Server - localhost:8080
 ```
 node index.js
+nodejs index.js (if the first command didn't work)
 ```
 ### Steps: Gateway 
 1. Go to app folder
@@ -87,11 +96,11 @@ assignment1 > gateway
 (Optional) Install node libraries
 ```
 npm install
-npm install body-parser
 ```
 2. Start nodejs Gateway Server - localhost:8000
 ```
 node index.js
+nodejs index.js (if the first command didn't work)
 ```
 
 ## 2. Open UI
