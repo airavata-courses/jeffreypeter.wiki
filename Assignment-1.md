@@ -38,24 +38,7 @@ mvn clean install
 java -cp target/application-1.0.jar com.sga.application.server.Server
 ```
 ### Steps: Python server 
-0. This microservice runs on Python 2.x. If you are running Python 3.x
-	- [Install](https://virtualenv.pypa.io/en/stable/installation/) virtualenv
-	- Move to the 'python' directory
-	```
-	assignment1 > python
-	```
-	- Create virtual environment 'venv'
-	```
-	virtualenv venv
-	```
-	- Active 'venv'
-	```
-	source venv/bin/activate
-	```
-	- Verify that the Python version is 2.x
-	```
-	python --version
-	```
+This micro service runs on Python 2.x. If you are running Python 3.x, please refer the [Notes section](#notes) at the bottom page to switch
 0. (Optional) If thrift libs is not installed in Python
     - Go to thrift-0.10.0 folder and Run the below command(sudo)
 
@@ -114,3 +97,37 @@ nodejs index.js (if the first command didn't work)
 **Response**: “sample:InNode:InPython:InJava”
 - Moreover on console messages are displayed when services communicate with each other
 - Please check the architecture diagram to understand the flow of the control
+
+# Notes
+## Switch Python version 
+(Windows)
+```
+python --version
+Python 3.4.2
+set PATH=C:\Python27;%PATH%
+python --version
+```
+or 
+(Windows, Linux)
+```
+py -2 PythonServer.py
+```
+(Windows, Linux)
+or
+- [Install](https://virtualenv.pypa.io/en/stable/installation/) virtualenv
+- Move to the 'python' directory
+```
+assignment1 > python
+```
+- Create virtual environment 'venv'
+```
+virtualenv venv
+```
+- Active 'venv'
+```
+source venv/bin/activate
+```
+- Verify that the Python version is 2.x
+```
+python --version
+```
