@@ -2,7 +2,7 @@
 ## Gateway Server
 ```
 docker pull jeffrav/gateway
-docker run --name gateway -it jeffrav/gateway -p 8000:8000
+docker run --name gateway -p 8000:8000 -it jeffrav/gateway
 ```
 ## NodeJS Server
 ```
