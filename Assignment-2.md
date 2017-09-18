@@ -9,7 +9,7 @@
 3. Create new pipeline project and use "assignment/build/Jenkinsfile" for building the project
 
 # Testing
-* Goto [http://149.165.169.92:7000](http://149.165.169.92:7000). Currently this is an async operation and so you the gate service responds immediately. Testing is a two-step process 1. we post the job 2. we check if the job is completed
+* Goto [http://149.165.169.92:7000](http://149.165.169.92:7000) or if you following the optional info then http://ip:7000. Currently this is an async operation and so you the gate service responds immediately. Testing is a two-step process 1. we post the job 2. we check if the job is completed
 1. Click the post button to post a job
 2. Then click the test button to check if its competed
 
