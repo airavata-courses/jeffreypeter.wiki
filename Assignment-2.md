@@ -33,5 +33,5 @@ docker run --name java -it jeffrav/java
 # API
 ```
 docker pull jeffrav/ui
-docker run --name ui --link gateway -p 7000:7000 jeffrav/ui;
+docker run --name ui --link gateway -p 7000:7000 jeffrav/ui
 ```
