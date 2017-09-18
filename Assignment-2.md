@@ -4,8 +4,8 @@
 2. Please send me a mail for Jenkins Username/password
 3. Trigger SGA Build in jenkins home.
 ## (Optional) Using Pipeline
-1. Install ssh-agent in Jenkins
-2. Configure the Credentials for your server in Jenkins with Id as 'PR'
+1. Install ssh-agent plugin in Jenkins
+2. Configure the Jenkins Credentials for ssh into VM in Jenkins (Id as 'PR')
 3. Create new pipeline project and use "assignment/build/Jenkinsfile" for building the project
 
 # Testing
