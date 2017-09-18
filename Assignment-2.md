@@ -1,5 +1,5 @@
 # Automation
-## Easy
+## Quick
 1. Jenkins http://149.165.156.66:8080
 2. Please send me a mail for Jenkins Username/password
 3. Trigger SGA Build in jenkins home.
