@@ -1,7 +1,12 @@
 # Automation
+## Easy
 1. Jenkins http://149.165.156.66:8080
 2. Please send me a mail for Jenkins Username/password
 3. Trigger SGA Build in jenkins home.
+## (Optional) Using Pipeline
+1. Install ssh-agent in Jenkins
+2. Configure the Credentials for your server in Jenkins with Id as 'PR'
+3. Create new pipeline project and use "assignment/build/Jenkinsfile" for building the project
 
 # Testing
 * Goto [http://149.165.169.92:7000](http://149.165.169.92:7000). Currently this is an async operation and so you the gate service responds immediately. Testing is a two-step process 1. we post the job 2. we check if the job is completed
