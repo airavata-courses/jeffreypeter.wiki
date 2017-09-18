@@ -1,4 +1,15 @@
-# Components
+# Automation
+1. Jenkins http://149.165.156.66:8080
+2. Please send me a mail for Jenkins Username/password
+3. Trigger SGA Build in jenkins home.
+
+# Testing
+* Goto [http://149.165.169.92:7000](http://149.165.169.92:7000). Currently this is an async operation and so you the gate service responds immediately. Testing is a two-step process 1. we post the job 2. we check if the job is completed
+1. Click the post button to post a job
+2. Then click the test button to check if its competed
+
+# Manual Process
+For manually pulling the docker for testing.
 ## Gateway Server
 ```
 docker pull jeffrav/gateway
@@ -20,11 +31,7 @@ docker pull jeffrav/java
 docker run --name java -it jeffrav/java
 ```
 # API
-1. Clone Master Branch of this Repo
-2. Open index.html **Issue: Please open the index.html in the same box as Gateway.**
-3. Enter value in Input Text field and click test button
-
-# Testing
-* On clicking the test button, you be able to see that the message been passed through Gateway, nodejs, python and java servers
-* Currently this is an async operation and so you the gate service responds immediately.
-* But the message reaches the end of the stack i.e Java server
+```
+docker pull jeffrav/ui
+docker run --name ui --link gateway -p 7000:7000 jeffrav/ui;
+```
