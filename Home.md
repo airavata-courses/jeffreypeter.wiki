@@ -8,6 +8,6 @@ Welcome to the jeffreypeter wiki!
 <td>Assignment 2 code base</td><th>master Branch</th>
 <tr>
 <tr>
-<td>assignment1 Branch - Assignment 1 code base</td><th>assignment1 Branch</th>
+<td>Assignment 1 code base</td><th>assignment1 Branch</th>
 <tr>
 </table>
