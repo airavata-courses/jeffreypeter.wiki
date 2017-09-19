@@ -1,5 +1,6 @@
 # Automation
 <b>Code Base: </b> Master branch
+[[/images/Assignment 2.png|Architecture]]
 
 ## Quick
 1. Jenkins http://149.165.156.66:8080
