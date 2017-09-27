@@ -8,3 +8,5 @@
       <td>https://github.com/apache/airavata/pull/116</td>
    </tr>
 </table>
+
+Please refer the Jira Issue page for more details.
