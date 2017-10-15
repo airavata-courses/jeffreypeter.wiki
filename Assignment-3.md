@@ -1,1 +1,1 @@
-Please refer the new wiki page (https://github.com/jeffreypeter/airavata/wiki/Project-3) for more details.
+Please refer the new wiki page (https://github.com/jeffreypeter/airavata/wiki/Project) for more details.
